@@ -4,7 +4,7 @@ resource "aws_s3_bucket" "upstream-team-bucket" {
   force_destroy = true
 
   tags = merge(local.common_tags, {
-    Name    = "upstream-team-${var.environment}-${var.team}-${var.bucket-use-case}"
+    Name = "upstream-team-${var.environment}-${var.team}-${var.bucket-use-case}"
   })
 }
 
