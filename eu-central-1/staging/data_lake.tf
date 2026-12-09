@@ -3,7 +3,7 @@ module "elite_engineers_staging_zone" {
   team            = "elite"
   bucket-use-case = "data-lake"
   versioning      = "Suspended"
-  team_contact = "victor"
+  team_contact    = "victor"
   environment     = var.environment
 }
 
